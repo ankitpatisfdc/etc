@@ -1,0 +1,2 @@
+# macOS
+auth       sufficient     pam_tid.so
